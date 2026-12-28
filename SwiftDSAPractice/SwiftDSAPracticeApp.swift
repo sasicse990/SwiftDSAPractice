@@ -11,7 +11,7 @@ import SwiftUI
 struct SwiftDSAPracticeApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ArrayProblemView()
         }
     }
 }

@@ -116,3 +116,33 @@ func reverseStr(_ input: String) -> String {
     return String(char)
 }
 
+// Moving zero
+
+func moveZeroatEnd(_ input: inout [Int]) -> [Int] {
+    
+    var j = 0
+    
+    for i in 0..<input.count {
+        if input[i] != 0 {
+            input.swapAt(i, j)
+            j += 1
+        }
+    }
+    
+    return input
+}
+
+// Remove duplicates from sorted array
+
+//Merge Sorted array
+
+//Valid Polyindrome ||
+
+// Container with Most Water
+
+// 3sum
+
+// Trapping rain water
+
+//Squares of sorted array
+
