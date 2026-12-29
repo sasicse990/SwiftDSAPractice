@@ -16,7 +16,11 @@ struct ArrayProblemView: View {
                 .padding()
             
             Button("Run solution") {
-                print("Your solutions:")
+                print("Your solutions: \(leftTriangle(3))")
+                print("Your solutions: \(trianglePattern(3))")
+                dimondPattern(3)
+                square(3)
+                rightTriangle(3)
                 
             }
         }

@@ -9,22 +9,6 @@ import Foundation
 
 // Two pointer problems
 
-
-func twoSum(_ numbers: [Int],_ target: Int) -> [Int] {
-
-    var map: [Int: Int] = [:]
-    for (index, number) in numbers.enumerated() {
-        let complemenry = target - number
-        if let previousIndex = map[complemenry] {
-            return [previousIndex, index]
-        }
-        map[number] = index
-        
-    }
-    return []
-}
-
-
 // efficiant while given array already sorted space complexity : O(1)
 
 func twoSumWithTwoPointer(_ numbers: [Int],_ target: Int) -> [Int] {
@@ -133,6 +117,39 @@ func moveZeroatEnd(_ input: inout [Int]) -> [Int] {
 }
 
 // Remove duplicates from sorted array
+// 1: return unique values count
+func removeDuplicatesFromSortedArray(_ input: inout [Int]) -> Int {
+
+    guard !input.isEmpty else { return 0 }
+
+    var j = 0
+
+    for i in 1..<input.count {
+
+        if input[i] != input[j] {
+            j += 1
+            input[j] = input[i]
+        }
+    }
+
+    return j + 1
+}
+// 2: return unique values
+
+func removeDuplicates(_ input: [Int]) -> [Int] {
+
+    guard !input.isEmpty else { return [] }
+
+    var result: [Int] = [input[0]]
+
+    for i in 1..<input.count {
+        if input[i] != result[result.count - 1] {
+            result.append(input[i])
+        }
+    }
+
+    return result
+}
 
 //Merge Sorted array
 
