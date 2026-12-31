@@ -151,6 +151,25 @@ func removeDuplicates(_ input: [Int]) -> [Int] {
     return result
 }
 
+// Remove Duplicates from Sorted Array    Two Pointers
+
+func removeDuplicates(_ nums: inout [Int]) -> Int {
+    guard !nums.isEmpty else {
+        return 0
+    }
+    
+    var i: Int = 0
+    
+    for j in 1..<nums.count {
+        if nums[i] != nums[j] {
+            i += 1
+            nums[i] = nums[j]
+        }
+    }
+    
+    return i + 1
+}
+
 //Merge Sorted array
 
 //Valid Polyindrome ||
